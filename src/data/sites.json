@@ -1,5 +1,21 @@
 [
   {
+    "url": "https://chromatica-design.com/",
+    "shot": "chromatica",
+    "lang": "ja",
+    "readyMs": 5000,
+    "motionIntro": true,
+    "gifDelayMs": 200,
+    "addedAt": "2026-12-01T12:38:00+09:00",
+    "title": "MOYOKO｜名古屋のWebデザイナー（Webサイト・LP・ロゴ制作）— Chromatica Design",
+    "tags": [
+      "デザイン",
+      "ポートフォリオ",
+      "個人サイト"
+    ],
+    "domainSince": "2025-04-30T12:10:37.000Z"
+  },
+  {
     "url": "https://aratanagara.com/",
     "shot": "aratanagara",
     "lang": "ja",
