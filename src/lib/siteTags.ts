@@ -1,4 +1,4 @@
-/** カード絞り込み用。sites.json の `tags` は表示ラベル（例: イラストレーター）の配列。 */
+/** 掲載メタデータ用。`tags` は `data-tags` と `#me-search-tag-catalog` に出力する表示ラベル（UI の絞り込みは未実装）。 */
 export function normalizeTags(tags: unknown): string[] {
 	if (!Array.isArray(tags)) return [];
 	const out: string[] = [];
