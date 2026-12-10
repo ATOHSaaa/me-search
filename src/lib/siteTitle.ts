@@ -23,7 +23,7 @@ export async function fetchSiteTitle(url: string, timeoutMs = 12_000) {
 			headers: {
 				Accept: 'text/html',
 				'User-Agent':
-					'Mozilla/5.0 (compatible; me-search/1.0; +https://github.com/astro)',
+					'Mozilla/5.0 (compatible; me-search/1.0; +https://github.com/ATOHSaaa/me-search)',
 			},
 		});
 		if (!res.ok) return '';
